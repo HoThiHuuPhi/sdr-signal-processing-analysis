@@ -1,0 +1,4 @@
+Expected_Frequency_kHz,Detected_Frequency_kHz,Frequency_Error_kHz,Peak_Magnitude_dB
+100.0,100.781,0.781,-12.616
+200.0,199.219,-0.781,-12.61
+500.0,499.219,-0.781,-12.9
